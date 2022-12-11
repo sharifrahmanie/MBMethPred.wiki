@@ -293,16 +293,16 @@ The `NeuralNetworkModel` is a function to train an artificial neural network mod
 ### Usage
 
 ```{r}
-# set.seed(1234)
-# fac <- ncol(Data1)
-# NewData <- sample(data.frame(t(Data1[,-fac])),10)
-# NewData <- cbind(rownames(NewData), NewData)
-# colnames(NewData)[1] <- "ID"
-# ann <- NeuralNetworkModel(Epochs = 100, 
-#                           NewData = NewData,
-#                           InstallTensorFlow = TRUE)
-# ModelMetrics(Model = ann)
-# NewDataPredictionResult(Model = ann)
+set.seed(1234)
+fac <- ncol(Data1)
+NewData <- sample(data.frame(t(Data1[,-fac])),10)
+NewData <- cbind(rownames(NewData), NewData)
+colnames(NewData)[1] <- "ID"
+ann <- NeuralNetworkModel(Epochs = 100,
+                          NewData = NewData,
+                          InstallTensorFlow = TRUE)
+ModelMetrics(Model = ann)
+NewDataPredictionResult(Model = ann)
 ```
 This function has the following arguments:
 
