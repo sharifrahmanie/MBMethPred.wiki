@@ -1,27 +1,8 @@
----
-title: "MBMethPred introduction"
-output: rmarkdown::html_vignette
-vignette: >
-  %\VignetteEngine{knitr::knitr}
-  %\VignetteIndexEntry{MBMethPred introduction}
-  %\VignetteEncoding{UTF-8}{inputenc}
----
-
-```{r, include = FALSE}
-
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>",
-  echo = TRUE,
-	fig.width = 6,
-	message = FALSE,
-	warning = FALSE
-)
+## Install MBMethPred package
+```{r}
+remotes::install_github("sharifrahmanie/MBMethPred")
 ```
-
-```{r setup, include = FALSE}
 require(MBMethPred)
-```
 
 ## Input file for prediction
 
