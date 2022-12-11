@@ -2,7 +2,9 @@
 ```{r}
 remotes::install_github("sharifrahmanie/MBMethPred")
 ```
+```{r}
 require(MBMethPred)
+```
 
 ## Input file for prediction
 
